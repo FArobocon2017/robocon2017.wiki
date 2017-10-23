@@ -84,10 +84,46 @@ sudo ldconfig
 ```
 
 ## 使用方法
+サンプルコード（sample.cpp）：
+```
+#include <opencv2/opencv.hpp>
+#include <iostream>
+#include <fstream>
 
+int main( int argc, char** argv){
+
+    cv::Mat img_rgb, img_gry, img_cny;
+
+    cv::namedWindow( "Example Gray", cv::WINDOW_AUTOSIZE );
+    cv::namedWindow( "Example Canny", cv::WINDOW_AUTOSIZE );
+
+    img_rgb = cv::imread( argv[1]);
+
+    cv::cvtColor( img_rgb, img_gry, cv::COLOR_BGR2GRAY);
+    cv::imshow( "Example Gray", img_gry );
+
+    cv::Canny( img_gry, img_cny, 10, 100, 3, true );
+    cv::imshow( "Example Canny", img_cny );
+
+
+    cv::waitKey(0);
+    return 0;
+}
+```
+コンパイル方法
+```
+export LD_LIBRARY_PATH=/usr/local/lib
+g++ sample.cpp -l opencv_core -l opencv_highgui -l opencv_imgproc -l opencv_imgcodecs
+./a.out img.jpg
+```
+実行すると、img.jpgに対するグレイスケール画像とエッジ抽出した結果が表示される。
 
 ## 参考
+Raspberry Pi 3にOpenCV 3.1のインストール：
 https://tomosoft.jp/design/?p=7476  
+Raspbian (Raspberry Pi 3 model B) に OpenCV 3.1 をインストールする：
 http://a244.hateblo.jp/entry/2016/10/18/053000  
+UbuntuにOpenCV3.2とcontribをインストールする：
 http://shibafu3.hatenablog.com/entry/2017/03/28/164125  
+まっさらなUbuntu16.04LTSにOpenCV3.1とopencv_contribをインストール：
 https://qiita.com/schwalbe1996/items/cfa9fde7ea2b825e4e6b  
