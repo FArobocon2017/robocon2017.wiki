@@ -8,7 +8,7 @@
 * gitとCmakeをインストールする。
 * 依存ファイルをインストールする。
 * OpenCVソースをダウンロードする。
-* Cmakeを使って自分の環境に合ったソースを生成する。
+* Cmakeを使ってMakefileを生成する。
 * ソースをビルドする。
 * ビルド結果を反映する。
 
@@ -54,12 +54,12 @@ $ git clone https://github.com/Itseez/opencv.git
 $ git clone https://github.com/Itseez/opencv_contrib.git
 ```
 
-## Cmakeを使って自分の環境に合ったソースを生成
+## Cmakeを使ってMakefileを生成
 ~/opencv/CMakeLists.txtを編集して，先頭に以下を追加する。
 ```
 set(CMAKE_CXX_FLAGS "-D_FORCE_INLINES ${CMAKE_CXX_FLAGS}")
 ```
-CMakeを使用してビルドを設定する。
+CMakeを使用してMakefileを生成する。
 ```
 $ cd ~/opencv
 $ mkdir build
