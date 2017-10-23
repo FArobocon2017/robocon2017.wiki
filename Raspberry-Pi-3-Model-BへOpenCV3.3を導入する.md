@@ -14,14 +14,14 @@
 
 ## パッケージの更新
 ```
-sudo apt-get update
-sudo apt-get upgrade
+$ sudo apt-get update
+$ sudo apt-get upgrade
 ```
 
 ## gitとCmakeのインストール
 ```
-sudo apt-get install git
-sudo apt-get install cmake
+$ sudo apt-get install git
+$ sudo apt-get install cmake
 ```
 
 ## 依存ファイルのインストール
@@ -32,26 +32,26 @@ deb-src http://～～～
 ```
 変更後、パッケージを更新する。
 ```
-sudo apt-get update
+$ sudo apt-get update
 ```
 以下のコマンドで必要な依存パッケージを入手する。
 ```
-sudo apt-get install build-essential pkg-config
-sudo apt-get build-dep opencv
-sudo apt-get install libjpeg-dev libtiff5-dev libjasper-dev libpng12-dev
-sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
-sudo apt-get install libxvidcore-dev libx264-dev
-sudo apt-get install libgtk2.0-dev
-sudo apt-get install libatlas-base-dev gfortran
-sudo apt-get install libprotobuf-dev protobuf-compiler
-sudo apt-get install -y libatlas-base-dev gfortran libeigen3-dev
+$ sudo apt-get install build-essential pkg-config
+$ sudo apt-get build-dep opencv
+$ sudo apt-get install libjpeg-dev libtiff5-dev libjasper-dev libpng12-dev
+$ sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
+$ sudo apt-get install libxvidcore-dev libx264-dev
+$ sudo apt-get install libgtk2.0-dev
+$ sudo apt-get install libatlas-base-dev gfortran
+$ sudo apt-get install libprotobuf-dev protobuf-compiler
+$ sudo apt-get install -y libatlas-base-dev gfortran libeigen3-dev
 ```
 
 ## OpenCVソースコードのダウンロード
 ```
-cd ~
-git clone https://github.com/Itseez/opencv.git
-git clone https://github.com/Itseez/opencv_contrib.git
+$ cd ~
+$ git clone https://github.com/Itseez/opencv.git
+$ git clone https://github.com/Itseez/opencv_contrib.git
 ```
 
 ## Cmakeを使って自分の環境に合ったソースを生成
@@ -61,10 +61,10 @@ set(CMAKE_CXX_FLAGS "-D_FORCE_INLINES ${CMAKE_CXX_FLAGS}")
 ```
 CMakeを使用してビルドを設定する。
 ```
-cd ~/opencv
-mkdir build
-cd build
-cmake -D CMAKE_BUILD_TYPE=RELEASE \
+$ cd ~/opencv
+$ mkdir build
+$ cd build
+$ cmake -D CMAKE_BUILD_TYPE=RELEASE \
  -D CMAKE_INSTALL_PREFIX=/usr/local \
  -D INSTALL_PYTHON_EXAMPLES=ON \
  -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules \
@@ -74,13 +74,13 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 ## ソースをビルド
 熱暴走を考慮してj2でコンパイル。
 ```
-make -j2
+$ make -j2
 ```
 
 ## ビルド結果を反映
 ```
-sudo make install
-sudo ldconfig
+$ sudo make install
+$ sudo ldconfig
 ```
 
 ## 使用方法
@@ -112,9 +112,9 @@ int main( int argc, char** argv){
 ```
 コンパイル方法
 ```
-export LD_LIBRARY_PATH=/usr/local/lib
-g++ sample.cpp -l opencv_core -l opencv_highgui -l opencv_imgproc -l opencv_imgcodecs
-./a.out img.jpg
+$ export LD_LIBRARY_PATH=/usr/local/lib
+$ g++ sample.cpp -l opencv_core -l opencv_highgui -l opencv_imgproc -l opencv_imgcodecs
+$ ./a.out img.jpg
 ```
 実行すると、img.jpgに対するグレイスケール画像とエッジ抽出した結果が表示される。
 
