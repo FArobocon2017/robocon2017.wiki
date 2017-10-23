@@ -67,13 +67,12 @@ cd build
 cmake -D CMAKE_BUILD_TYPE=RELEASE \
  -D CMAKE_INSTALL_PREFIX=/usr/local \
  -D INSTALL_PYTHON_EXAMPLES=ON \
- -D WITH_CUBLAS=ON \
- -D WITH_TBB=ON \
  -D OPENCV_EXTRA_MODULES_PATH=~/opencv_contrib/modules \
  -D BUILD_EXAMPLES=ON ..
 ```
 
 ## ソースをビルド
+熱暴走を考慮してj2でコンパイル。
 ```
 make -j2
 ```
