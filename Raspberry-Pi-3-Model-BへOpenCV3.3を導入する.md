@@ -119,11 +119,11 @@ $ ./a.out img.jpg
 実行すると、img.jpgに対するグレイスケール画像とエッジ抽出した結果が表示される。
 
 ## 参考
-Raspberry Pi 3にOpenCV 3.1のインストール：
+Raspberry Pi 3にOpenCV 3.1のインストール：  
 https://tomosoft.jp/design/?p=7476  
-Raspbian (Raspberry Pi 3 model B) に OpenCV 3.1 をインストールする：
+Raspbian (Raspberry Pi 3 model B) に OpenCV 3.1 をインストールする：  
 http://a244.hateblo.jp/entry/2016/10/18/053000  
-UbuntuにOpenCV3.2とcontribをインストールする：
+UbuntuにOpenCV3.2とcontribをインストールする：  
 http://shibafu3.hatenablog.com/entry/2017/03/28/164125  
-まっさらなUbuntu16.04LTSにOpenCV3.1とopencv_contribをインストール：
+まっさらなUbuntu16.04LTSにOpenCV3.1とopencv_contribをインストール：  
 https://qiita.com/schwalbe1996/items/cfa9fde7ea2b825e4e6b  
