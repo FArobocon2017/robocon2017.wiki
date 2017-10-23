@@ -42,7 +42,6 @@ $ sudo apt-get install libjpeg-dev libtiff5-dev libjasper-dev libpng12-dev
 $ sudo apt-get install libavcodec-dev libavformat-dev libswscale-dev libv4l-dev
 $ sudo apt-get install libxvidcore-dev libx264-dev
 $ sudo apt-get install libgtk2.0-dev
-$ sudo apt-get install libatlas-base-dev gfortran
 $ sudo apt-get install libprotobuf-dev protobuf-compiler
 $ sudo apt-get install -y libatlas-base-dev gfortran libeigen3-dev
 ```
