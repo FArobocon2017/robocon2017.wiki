@@ -4,10 +4,10 @@
 * Kernel 4.9.35-v7+
 
 ## パッケージの更新
-'''
+```
 sudo apt-get update
 sudo apt-get update
-'''
+```
 ## 依存ファイルのインストール
 
 ## OpenCVソースコードのダウンロード
