@@ -44,7 +44,7 @@ $ make
 $ sudo make install
 $ sudo ldconfig
 ```
-途中で失敗した場合（90%ぐらい）　　
+途中で失敗した場合（90%ぐらい）  
 "ldconfig"後に再度"make install"を実行する。
 
 ## 参考
