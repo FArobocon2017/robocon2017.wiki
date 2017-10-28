@@ -29,11 +29,6 @@ $ mkdir build
 $ cd build
 $ cmake ..
 ```
-OpenCVのインストール先の違いにより、Makefileを一か所書き換える。
-```
-例１： CFLAGS_OPENCV = -I/usr/include/opencv  
-例２： CFLAGS_OPENCV = -I/usr/local/include/opencv  
-```
 メイクする。
 ```
 $ make
