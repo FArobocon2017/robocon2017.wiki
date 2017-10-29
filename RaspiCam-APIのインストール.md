@@ -6,16 +6,10 @@
 * Raspberry Pi Camera V2
 
 ## 流れ
-* ファームウェアを更新する。
 * RaspiCam APIソースをダウンロードする。
 * ソースをビルドする。
 * ビルド結果を反映する。
 
-## ファームウェアの更新
-シャッタースピードを制御するため、ファームウェアを更新する。
-```
-$ sudo rpi-update
-```
 
 ## RaspiCam APIソースをダウンロード
 RaspiCamサイト（https://www.uco.es/investiga/grupos/ava/node/40）を参考に  
